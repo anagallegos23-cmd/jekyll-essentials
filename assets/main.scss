@@ -40,3 +40,74 @@ a {
 .site-footer a, .footer-heading {
   color: #93c5fd !important;
 }
+
+/* Estilos dinámicos e interactivos */
+.hero-banner {
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+  color: #ffffff;
+  padding: 28px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+.hero-banner h2 {
+  margin-top: 0;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.btn-interactivo {
+  background-color: #f59e0b;
+  color: #1e293b;
+  border: none;
+  padding: 12px 22px;
+  font-size: 15px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  margin-top: 10px;
+}
+
+.btn-interactivo:hover {
+  background-color: #fbbf24;
+  transform: translateY(-3px);
+}
+
+.alerta-oculta {
+  display: none;
+  background-color: rgba(255, 255, 255, 0.18);
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.tarjetas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.tarjeta-dinamica {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-top: 4px solid #7c3aed;
+  border-radius: 10px;
+  padding: 18px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta-dinamica:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(124, 58, 237, 0.15);
+}
+
+.tarjeta-dinamica h3 {
+  margin-top: 0;
+  font-size: 17px;
+  color: #1e293b;
+}
